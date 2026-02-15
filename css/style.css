@@ -1,0 +1,49 @@
+.item {
+   position: relative;
+}
+
+.item .caption {
+   position: absolute;
+   left: 10%;
+   bottom:20px;
+   width: 80%;
+}
+
+.item  img {
+   cursor: pointer;
+}
+
+.light-container {
+   position: fixed;
+   inset: 0;
+   z-index: 999;
+   background-color: rgba(0 , 0 , 0 , .6);
+   display: flex;
+   align-items: center;
+   justify-content: center;
+}
+
+.box {
+   width: 80%;
+   height: 80%;
+   background-image: url(../images/g-1.webp);
+   background-size: cover;
+   background-position: center;
+   display: flex;
+   align-items: center;
+   justify-content: space-between;
+   position: relative;
+}
+
+.box i {
+   cursor: pointer;
+   font-size: 30px;
+   margin-inline: 10px;
+}
+
+.box  #close {
+   position: absolute;
+   top: 10px;
+   right: 0;
+
+}
